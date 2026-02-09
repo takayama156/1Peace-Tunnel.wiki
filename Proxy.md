@@ -1,6 +1,6 @@
 Panduan cepat setup proxy
 
-###Daftar Isi
+### Daftar Isi
 - Sistem Operasi
     - [Linux](https://gist.github.com/takayama156/b2ace5020004dfb8c39fdf3eb3a202ed)
     - Windows
