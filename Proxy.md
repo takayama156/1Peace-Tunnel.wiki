@@ -1,15 +1,44 @@
 Panduan cepat setup proxy
 
 ### Daftar Isi
-- Sistem Operasi
-    - [Linux](https://gist.github.com/takayama156/b2ace5020004dfb8c39fdf3eb3a202ed)
-    - Windows
-    - Android
-- Peramban Desktop
-    - [Firefox](https://gist.github.com/takayama156/25d00ace491269869e4df322ea2f850e)
+- [Arti](#arti)
+- [Sistem Operasi](#sistem-operasi)
+  - [Linux](#linux)
+    - [Distro](#distro)
+        - [Persiapan](#persiapan)
+    - [Lingkungan Desktop](#lingkungan-desktop)
+        - [KDE](#kde)
+        - [Gnome](#gnome)
+    - [Manajer Aplikasi](#manajer-aplikasi)
+        - [APT](#apt)
+        - [SNAP](#snap)
+  - [Windows](#windows)
+  - [Android](#android)
+    - [Wifi](#wifi)
+- [Peramban](#peramban)
+  - [Firefox](#firefox)
 
-## Sistem Operasi
-### Linux
+# Arti
+
+```
+http://user:password@proxy.local:0000/
+```
+
+Diatas adalah contoh sebuah proxy, ganti dengan yang anda miliki.
+
+| Value       | Mangsud       |
+| ----------- | ------------- |
+| user        | Nama pengguna |
+| password    | Kata sandi    |
+| proxy.local | Domain proxy  |
+| 0000        | Port          |
+
+# Sistem Operasi
+
+## Linux
+
+### Distro
+
 Setiap package di Linux bisa memiliki konfigurasi proxy-nya sendiri-sendiri
 ##### Persiapan
 Hampir semua distro mengkonfigurasikan proxy pada `/etc/environment`
@@ -37,15 +66,6 @@ export ftp_proxy="http://user:password@proxy.local:0000/0"
 export all_proxy="http://user:password@proxy.local:0000/"
 ```
 
-##### Arti
-Value diatas adalah contoh, ganti dengan yang anda miliki.
-
-| Value       | Mangsud       |
-| ----------- | ------------- |
-| user        | Nama pengguna |
-| password    | Kata sandi    |
-| proxy.local | Domain proxy  |
-| 0000        | Port          |
 ### Lingkungan Desktop
 ##### KDE
 Untuk pengguna Kubuntu, Ubuntu Studio dan Fedora Spin
@@ -108,4 +128,28 @@ Hapus proxy:
 sudo snap unset system proxy.http
 sudo snap unset system proxy.https
 ```
+## Windows
+Untuk pengguna Windows 10
+1. Pergi ke `Settings`
+2. Pilih `Network & Internet` lalu klik `Proxy`
+3. Aktifkan toggle proxy yang sesuai dengan yang anda miliki
+4. Jika sudah klik `Save`
+## Android
+Untuk One UI 3 dengan Android 11
+### Wifi
+1. Pergi ke `Pengaturan Wifi`, lalu pilih ikon `gear`![[Screenshot_20260209-155103_Settings.jpg]]
+2. Pilih `Tingkat lanjut` lalu pilih `Proksi`![[Screenshot_20260209-155111_Settings.jpg]]
+3. Pilih tipe dan masukkan proxy yang sesuai dengan yang anda miliki
+4. Jika sudah klik `Simpan`
 
+# Peramban
+
+## Firefox
+
+Jika proxy system tidak berdampak pada browser, ikuti langkah dibawah
+
+1. Klik ikon `garis tiga` di kanan atas lalu pilih `Pengaturan`, bisa juga melalui url `about:preferences`
+2. Di tab `Umum` cari `Setelan jaringan`
+3. Klik `Setelan`
+4. Pilih tipe dan masukkan proxy yang sesuai dengan yang anda miliki
+5. Jika sudah klik `Oke`
