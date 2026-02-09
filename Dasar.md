@@ -1,8 +1,20 @@
 ### Persiapan
 Emangnya lagi ada apa sih mint? silahkan simak penjelasan kami berikut ini.
 
-**Deep Packet Inspection**
+- [Persiapan](#persiapan)
+    - [Deep Packet Inspection](#deep-packet-inspection)
+    - [Help I Can Access Reddit](#help-i-can-access-reddit)
+- [Panduan Umum](#panduan-umum)
+    - [DNSCrypt](#dnscrypt)
+    - [VPN](#vpn)
+    - [Proxy](#proxy)
+- [Panduan Lanjutan](#panduan-lanjutan)
+    - [Tor Network](#tor-network)
+	    - [Panduan cepat untuk Ubuntu:](#https://gist.github.com/takayama156/953987ecb534d5c7dfa7ae9dbe5c3a21)
+    - [Anti-DPI](#anti-dpi)
+    - [Lain-lain](#lain-lain)
 
+##### Deep Packet Inspection
 Sebelumnya beberapa penyedia layanan internet kini sudah menerapkan inspeksi paket mendalam untuk memantau dan memblokir konten tertentu di internet.
 
 Mirisnya, mereka kini juga sudah mulai menerapkan DNS spoofing yang mengakibatkan sebagian user dari penyedia tadi tidak bisa mengunakan penyedia DNS alternatif seperti Cloudflare 1.1.1.1 atau Google 8.8.8.8
@@ -11,8 +23,7 @@ Ingfo selengkapnya
 - DPI: https://github.com/bebasid/bebasid#pemberitahuan-tentang-dpi
 - DNS Poisoning: https://www.cloudflare.com/learning/dns/dns-cache-poisoning/
 
-**Help I Can Access Reddit**
-
+##### Help I Can Access Reddit
 Thread ini ada bukan tanpa alasan, silahkan dicek terlebih dahulu:
 https://www.reddit.com/r/indonesia/comments/12p08sr/help_i_cant_access_reddit_now_2023_megathread/
 
@@ -39,8 +50,7 @@ Penyedia VPN tanpa log
 - ProtonVPN https://proton.me/
 - Windscribe https://windscribe.com/
 
-**Proxy**
-
+##### Proxy
 Komputer orang yang bisa membantumu meraih situs tujuan.
 
 Dibawah ini adalah proxy berbasis peramban, untuk versi domain silahkan cari di mesin pencari:
@@ -55,7 +65,6 @@ Sangat kompleks.
 
 ##### Tor Network
 Proxy yang lebih aman, bisa dipakai membuka domain onion.
-
 https://www.torproject.org/
 
 Setup:
@@ -64,7 +73,7 @@ Setup:
 - Android https://www.torproject.org/download/#android
 - IOS https://onionbrowser.com/
 
-Panduan Cepat Untuk Ubuntu:
+Panduan cepat untuk Ubuntu:
 https://gist.github.com/takayama156/68cbb9afe77259c4ef05c88272f71e57
 
 Dapatkan Bridge Alternatif:
