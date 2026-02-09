@@ -9,6 +9,7 @@ Situasi dunia internet saat ini semakin lama semakin azur dan susah ditebak, imb
     - [Proxy](https://github.com/takayama156/1Peace-Tunnel/wiki/Dasar#proxy)
 - [Panduan Lanjutan](https://github.com/takayama156/1Peace-Tunnel/wiki/Dasar#panduan-lanjutan)
     - [Tor Network](https://github.com/takayama156/1Peace-Tunnel/wiki/Dasar#tor-network)
+	    - [Panduan cepat untuk Ubuntu](https://gist.github.com/takayama156/68cbb9afe77259c4ef05c88272f71e57)
     - [Anti-DPI](https://github.com/takayama156/1Peace-Tunnel/wiki/Dasar#anti-dpi)
     - [Lain-lain](https://github.com/takayama156/1Peace-Tunnel/wiki/Dasar#lain-lain)
 - [Mitigasi 1CAK Peace Bileknity](https://github.com/takayama156/1Peace-Tunnel/wiki/Mitigasi-1CAK-Peace-Bileknity)
