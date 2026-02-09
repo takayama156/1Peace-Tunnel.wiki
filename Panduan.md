@@ -1,0 +1,8 @@
+- [Proxy](#panduan-umum)
+    - [Linux](#dnscrypt)
+    - [Windows](#vpn)
+    - Android
+    - Peramban
+	    - Firefox
+- [Tor](#panduan-lanjutan)
+    - [Ubuntu](#tor-network)
