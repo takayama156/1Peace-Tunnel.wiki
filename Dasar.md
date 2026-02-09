@@ -10,7 +10,7 @@ Emangnya lagi ada apa sih mint? silahkan simak penjelasan kami berikut ini.
     - [Proxy](#proxy)
 - [Panduan Lanjutan](#panduan-lanjutan)
     - [Tor Network](#tor-network)
-	    - [Panduan cepat untuk Ubuntu](https://gist.github.com/takayama156/953987ecb534d5c7dfa7ae9dbe5c3a21)
+	    - [Panduan cepat untuk Ubuntu](https://gist.github.com/takayama156/68cbb9afe77259c4ef05c88272f71e57)
     - [Anti-DPI](#anti-dpi)
     - [Lain-lain](#lain-lain)
 
