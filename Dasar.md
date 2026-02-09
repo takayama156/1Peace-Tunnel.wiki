@@ -24,11 +24,9 @@ Ingfo selengkapnya
 - DNS Poisoning: https://www.cloudflare.com/learning/dns/dns-cache-poisoning/
 
 ##### Help I Can Access Reddit
-Thread ini ada bukan tanpa alasan, silahkan dicek terlebih dahulu:
-https://www.reddit.com/r/indonesia/comments/12p08sr/help_i_cant_access_reddit_now_2023_megathread/
+Thread ini ada bukan tanpa alasan, silahkan dicek terlebih dahulu: https://www.reddit.com/r/indonesia/comments/12p08sr/help_i_cant_access_reddit_now_2023_megathread/
 
 Versi salinan jika yang diatas tidak bisa diakses:
-
 https://telegra.ph/Help-I-cant-access-Reddit-now-2023-Megathread-02-07
 
 ### Panduan Umum
