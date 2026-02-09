@@ -137,9 +137,9 @@ Untuk pengguna Windows 10
 ## Android
 Untuk One UI 3 dengan Android 11
 ### Wifi
-1. Pergi ke `Pengaturan Wifi`, lalu pilih ikon `gear`!
+1. Pergi ke `Pengaturan Wifi`, lalu pilih ikon `gear`
 ![Screenshot_20260209-155103_Settings](https://github.com/user-attachments/assets/e4b3e646-fc17-4299-8d02-c51ecc2a1b2c)
-2. Pilih `Tingkat lanjut` lalu pilih `Proksi`!
+2. Pilih `Tingkat lanjut` lalu pilih `Proksi`
 ![Screenshot_20260209-155111_Settings](https://github.com/user-attachments/assets/d6453dea-57bb-4872-8076-b61f16c55a5b)
 3. Pilih tipe dan masukkan proxy yang sesuai dengan yang anda miliki
 4. Jika sudah klik `Simpan`
