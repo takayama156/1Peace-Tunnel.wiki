@@ -99,20 +99,3 @@ Contoh project:
 Terdapat cara lain seperti I2P dan SSH Tunneling.
 
 Untuk yang ini agak sulit memberi contoh dan menjelaskannya, anda dapat mencarinya di mesin pencari.
-
-### Mitigasi 1CAK Peace Bileknity
-Arahan evakuasi darurat jika platform dan layanan utama terputus.
-
-##### Chat Privat
-- WhatsApp: Utama
-- Discord: Evakuasi Primer
-- Telegram: Evakuasi Sekunder
-
-##### Komunitas Publik
-- Reddit: Utama
-- Facebook: Evakuasi Primer
-
-##### Evakuasi Ketiga
-Jika semuanya terputus
-- Email: peacebileknity@proton.me
-- Telegraf: 
