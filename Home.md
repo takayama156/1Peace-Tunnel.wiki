@@ -1,10 +1,10 @@
 Situasi dunia internet saat ini semakin lama semakin azur dan susah ditebak, imbas masifnya penyensoran dan geopolitis yang makin memanas, memaksa kita semua untuk bersiap menghadapi segala macam kemungkinan terburuk.
 
-### Daftar Isi
 - [Persiapan](#persiapan)
 - [Panduan Umum](#panduan-umum)
     - [DNSCrypt](#dnscrypt)
     - [VPN](#vpn)
+    - [Proxy](#vpn)
 - [Panduan Lanjutan](#panduan-lanjutan)
     - [Tor Network](#tor-network)
     - [Anti-DPI](#anti-dpi)
