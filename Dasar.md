@@ -57,7 +57,7 @@ Dibawah ini adalah proxy berbasis peramban, untuk versi domain silahkan cari di 
 Croxyproxy https://www.croxyproxy.com/
 
 Panduan cepat setup proxy berbasis domain:
-https://gist.github.com/takayama156/953987ecb534d5c7dfa7ae9dbe5c3a21
+https://github.com/takayama156/1Peace-Tunnel/wiki/Proxy
 
 ### Panduan Lanjutan
 Sangat kompleks.
