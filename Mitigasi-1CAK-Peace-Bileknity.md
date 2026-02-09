@@ -12,4 +12,4 @@ Arahan evakuasi darurat jika platform dan layanan utama terputus.
 ##### Evakuasi Ketiga
 Jika semuanya terputus
 - Email: peacebileknity@proton.me
-- Telegraf: 
+- Telegraf: https://telegra.ph/Akses-Darurat-02-09
